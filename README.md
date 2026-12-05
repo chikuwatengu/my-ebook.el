@@ -1,13 +1,13 @@
-,# 📚 my-ebook.el
-,# Non-destructive Org-to-LaTeX part builder for Emacs ✨
+# 📚 my-ebook.el
+# Non-destructive Org-to-LaTeX part builder for Emacs ✨
 
-,# 📖 概要 / Overview
+# 📖 概要 / Overview
 
 my-ebook.el は、Emacs の *Org-mode* で執筆した原稿（シングルソース）の自由度と、*LaTeX (=.tex=)* による精密な組版・手動デザインを両立させるための、非破壊ビルドシステムです 🚀
 
 従来の「1つの =.org= ファイルから完成品の =.tex= を毎回丸ごと上書き生成する」ワークフローでは、=.tex= 側で凝った装飾やレイアウトを手書きしても、次に原稿を修正して再エクスポートした瞬間にすべて上書きされて消えてしまいます 😱
 
-=my-ebook.el= はこの問題を根本から解決します。
+my-ebook.el はこの問題を根本から解決します。
 
 **「文章の執筆は Org-mode で軽快に。組版とデザインは LaTeX で自由自在に。」** 🎨✒️
 
