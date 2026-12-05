@@ -36,7 +36,7 @@ my-ebook.el はこの問題を根本から解決します。
 
 元原稿（例: =book.org=）に対してビルドを実行すると、以下のような構成が生成されます。
 
-#+begin_src text
+``` text
   project-dir/
   ├── book.org               # ✍️ 【元原稿】あなたが執筆・編集するファイル
   ├── main.tex               # 🎨 【親TeX】初回のみ自動生成。以降はあなたが自由に装飾・編集
@@ -44,7 +44,7 @@ my-ebook.el はこの問題を根本から解決します。
   └── parts/                 # 📦 【部品フォルダ】再ビルドのたびに最新内容で自動更新
       ├── p-8f3a_title.tex   #    └ 見出しの文言のみ（末尾 % 止め）
       └── p-8f3a_body.tex    #    └ その見出し直下の本文のみ
-#+end_src
+```
 
 ---
 
@@ -55,7 +55,7 @@ my-ebook.el はこの問題を根本から解決します。
 
 ※ 本パッケージはユーザーのキーマップを汚染しないよう、デフォルトのキーバインドを定義していません。お好みのキーを割り当ててご使用ください ⌨️
 
-#+begin_src emacs-lisp
+``` emacs-lisp
   (use-package my-ebook
     :ensure nil
     :straight nil
@@ -67,29 +67,29 @@ my-ebook.el はこの問題を根本から解決します。
                 ("C-c m b" . my-ebook/build-tex-parts)
                 ("C-c m s" . my-ebook/sync-new-entries)
                 ("C-c m r" . my-ebook/set-role)))
-#+end_src
+```
 
 ---
 
 # 🚀 使い方 / Usage
 
-** 1. 原稿を書く ✍️
+## 1. 原稿を書く ✍️
 普段通りに Org-mode で見出しと本文を書きます。
 - 出力から除外したいメモや設定ツリーには :noexport: タグを付けます。
 - 巻末注（Endnotes）を出力したい見出しには、カーソルを置いて M-x my-ebook/set-role を実行し、endnotes を選択します（プロパティドロワー内に :my-ebook-role: endnotes が設定されるため、Web/Markdown 側へのエクスポートにも悪影響を与えません）。
 
-** 2. 部品をビルドする 🔨
+## 2. 部品をビルドする 🔨
 Org バッファを開いた状態で M-x my-ebook/build-tex-parts を実行します。
 - 未設定の見出しに :my-ebook-id: p-xxxx が自動付与されます。
 - parts/ フォルダに各見出しの _title.tex と _body.tex が書き出されます。
 - 初回のみ、すぐに LuaLaTeX でコンパイル可能な main.tex が自動生成されます。
 
-** 3. main.tex を自由にカスタマイズする 🎨
+## 3. main.tex を自由にカスタマイズする 🎨
 生成された main.tex を開き、お好みの組版・装飾を施します。
 
 プリアンブルには階層ごとの抽象マクロが用意されているため、一括装飾も個別装飾も自由自在です：
 
-, #+begin_src latex
+``` latex
   % 階層ごとの一括デザイン変更（プリアンブルで定義）
   \newcommand{\ebookH1}[1]{\chapter{#1}}
   \newcommand{\ebookH2}[1]{\section{#1}}
@@ -97,9 +97,9 @@ Org バッファを開いた状態で M-x my-ebook/build-tex-parts を実行し�
   % 特定の見出しだけ個別に装飾コマンドで囲む例
   \section{\mySpecialOrnament{\input{parts/p-8f3a_title.tex}}}
   \input{parts/p-8f3a_body.tex}
-, #+end_src
+```
 
-** 4. 新しい見出しを追加したとき 🔄
+## 4. 新しい見出しを追加したとき 🔄
 執筆を進める中で新しい章や節を追加した場合は、以下の2ステップで反映します。
 1. M-x my-ebook/build-tex-parts で新しい部品ファイルを生成。
 2. M-x my-ebook/sync-new-entries で、まだ main.tex に配置されていない新規見出しだけを \end{document} の直前に追記。
