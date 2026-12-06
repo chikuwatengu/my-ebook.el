@@ -153,10 +153,10 @@ my-ebook.elのシステムは、複雑になりがちな印刷物の制作工程
 
 # 🕹️ コマンド一覧 / Commands
 
+## my-ebook
+メインのバッチコマンドです。基本は、ほぼこれだけ実行していれば大丈夫です。
 ## my-ebook/initialize
 組版方向の選択などの各種出力初期設定ファイル、およびルビ辞書ファイルの生成。
-## my-ebook
-メインのバッチコマンド。
 ## my-ebook/build-tex-parts
 見出しおよびプリアンブル部品の生成・更新。
 ## my-ebook/generate-main-tex
