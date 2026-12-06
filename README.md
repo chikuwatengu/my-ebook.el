@@ -30,7 +30,7 @@ my-ebook.el はこの問題を根本から解決します。
 
 ######   👇 こういうことになりません。
 
-###    (*一　\ltjruby{飯}{めし}\ltjruby{五}{ご}\ltjruby{人}{にん}\ltjruby{前}{まえ}\ltjruby{肉}{にく}\ltjruby{十}{じゅう}\ltjruby{人}{にん}\ltjruby{前}{まえ}*)
+##    (一　\ltjruby{飯}{めし}\ltjruby{五}{ご}\ltjruby{人}{にん}\ltjruby{前}{まえ}\ltjruby{肉}{にく}\ltjruby{十}{じゅう}\ltjruby{人}{にん}\ltjruby{前}{まえ})
 
   - 「ルビ辞書」のしくみは、単に最終的な出力での性格な記述に変換しているだけですので、基本的にはどんな形式にでも対応できます。v.0.3.0-alphaの現時点では、LaTeXと、HTML出力については、現状はZolaよるMarkdown経由でのHTML出力のみ動作確認済みですが、今後確認がとれ次第、こちらに追記していこうと思います。
 - 🎛️ *柔軟で寛容なプロパティ入力（UI設計）*
