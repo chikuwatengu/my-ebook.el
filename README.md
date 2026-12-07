@@ -1,5 +1,5 @@
 # 📚 my-ebook.el
-## Non-destructive Org-to-LaTeX part builder for Emacs ✨
+## Non-destructive Ebook builder for Emacs ✨
 
 # 📖 概要 / Overview
 
