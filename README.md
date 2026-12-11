@@ -100,7 +100,7 @@ my-ebook.elのシステムは、複雑になりがちな印刷物の制作工程
 ---
 
 # 💡 任意のお助けプラグイン（`chi-ruby-plugin.el`）
-`my-ebook/initialize` で生成される設定ファイルを `#+SETUPFILE:` で読み込めば標準でルビが機能しますが、共通ルビプラグイン [chi-ruby-plugin.el](https://github.com) をあわせて導入しておくと、**うっかり `#+SETUPFILE:` を書き忘れたファイルや、ルビ辞書にまだ登録していない単語があっても `Undefined Org macro: r` でビルドが止まらない（自動的に `親文字(よみ)` へフォールバックする）** ため、執筆中のストレスがなくなります 🍡✨
+`my-ebook/initialize` で生成される設定ファイルを `#+SETUPFILE:` で読み込めば標準でルビが機能しますが、共通ルビプラグイン [chi-ruby-plugin.el](https://github.com/chikuwatengu/chi-ruby-plugin.el) をあわせて導入しておくと、**うっかり `#+SETUPFILE:` を書き忘れたファイルや、ルビ辞書にまだ登録していない単語があっても `Undefined Org macro: r` でビルドが止まらない（自動的に `親文字(よみ)` へフォールバックする）** ため、執筆中のストレスがなくなります 🍡✨
 
 ---
 
